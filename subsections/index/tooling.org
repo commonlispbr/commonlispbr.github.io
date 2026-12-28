@@ -8,7 +8,7 @@ Common Lisp.
 - [Inglês] Mini-manual do Emacs, por [[https://github.com/tuhdo][tuhdo]]
   - [[http://tuhdo.github.io/emacs-tutor.html][Parte 1: O Básico]]
   - [[http://tuhdo.github.io/emacs-tutor2.html][Parte 2: Por que parênteses importam]]
-  - [[http://tuhdo.github.io/emacs-tutor3.html][Parte 3: Customizando e extendendo o Emacs]]
+  - [[http://tuhdo.github.io/emacs-tutor3.html][Parte 3: Customizando e estendendo o Emacs]]
 
 ** Spacemacs
    - [Português] [[file:spacemacs-guide.html][Guia: Spacemacs como ambiente de programação para Common Lisp]].
@@ -31,7 +31,7 @@ e que funcione em quase qualquer sistema operacional.
 * SLIME
 
 SLIME significa /SUPERIOR LISP INTERACTION MODE for EMACS/. É uma
-das coisas mais fascinante que se faz Common Lisp uma linguagem tão
+das coisas mais fascinantes que se faz Common Lisp uma linguagem tão
 produtiva e o Emacs ser seu editor ideal.
 
 - [Inglês] [[https://astraybi.wordpress.com/2015/08/02/how-to-install-slimesbclquicklisp-into-emacs/][Instalando SLIME + SBCL + Quicklisp no Emacs]], por Astray_BI
@@ -43,7 +43,7 @@ produtiva e o Emacs ser seu editor ideal.
 * Compiladores
 
 - [Inglês] [[http://sbcl.org/][SBCL]]: Steel Bank Common Lisp (recomendado)
-- [Inglês] [[https://common-lisp.net/project/ecl/][ECL]]: Embedabble Common Lisp
+- [Inglês] [[https://common-lisp.net/project/ecl/][ECL]]: Embeddable Common Lisp
 - [Inglês] [[https://clisp.sourceforge.io/][GNU CLISP]] (obsoleto desde 2010, artefato histórico)
 - [Inglês] [[https://ccl.clozure.com/][CCL]]: Clozure Common Lisp ([[https://clojure.org/][Clojure]] é outra coisa, não confunda!)
 
