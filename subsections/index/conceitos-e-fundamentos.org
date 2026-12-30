@@ -11,12 +11,12 @@ Inteligência Artificial.
 
 Dialetos Lisp [fn:1] têm uma sintaxe singular simplificada para
 denotar, listas e símbolos, que podem ou não estarem associados a
-valores e/ou a procedimentos. Na linguagens da família Lisp, há a
+valores e/ou a procedimentos. Nas linguagens da família Lisp, há a
 peculiaridade de existir uma linha muito tênue de separação entre
 dados e procedimentos no código-fonte. Na realidade, é possível
 produzir código a partir de dados e vice-versa! Uma das
 características fortes da linguagem é o uso da [[https://pt.wikipedia.org/wiki/Nota%C3%A7%C3%A3o_polonesa][notação polonesa]] que
-simplifica a sintaxe da linguagem, de forma a previnir ambiguidades:
+simplifica a sintaxe da linguagem, de forma a prevenir ambiguidades:
 operações e operandos são denotados de forma explícita, em sua ordem
 de precedência, no uso de listas.
 
@@ -39,7 +39,7 @@ conhecidos são Common Lisp, Scheme e Clojure.
 * O que é Common Lisp?
 
 Common Lisp é uma linguagem multi-paradigma pertencente a família de
-linguagems de programação Lisp. Suporta os paradigmas de programação
+linguagens de programação Lisp. Suporta os paradigmas de programação
 funcional, procedural e orientado a objetos.
 
 No início dos anos 80, existiam dezenas de implementações Lisp

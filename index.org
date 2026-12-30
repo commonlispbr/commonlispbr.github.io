@@ -8,7 +8,7 @@
 #+OPTIONS: toc:nil
 
 #+BEGIN_ABSTRACT
-Olá! Seja-bem vindo ao grupo de estudos
+Olá! Seja bem-vindo ao grupo de estudos
 e projetos do Common Lisp Brasil!
 
 - Grupo *oficial* do Telegram: [[https://telegram.me/commonlispbr][Common Lisp Brasil]].

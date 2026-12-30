@@ -24,7 +24,7 @@ inicialmente feito justamente em Lisp!
 * Livros
 # Os livros físicos devem conter link para compra em lojas no Brasil. Links de compras em outros países não serão aceitos.
 
-- Common Lisp: A Gentle Introduction to Symbolic Computation, por David S. Touretsky
+- Common Lisp: A Gentle Introduction to Symbolic Computation, por David S. Touretzky
   - [[https://www.amazon.com.br/Common-LISP-Introduction-Computation-Engineering-ebook/dp/B00IZUEG1G/][Livro físico]] [Amazon]
   - [[https://www.cs.cmu.edu/~dst/LispBook/][Versão online]]
 
